@@ -8,9 +8,8 @@
 ## Communication
 
 * [FAQ]()
-* [Ask a question]()
-* [Submit an issue]()
-* [Open a pull request]()
+* [Submit an issue](https://github.com/FudanSELab/train-ticket/issues)
+* [Open a pull request](https://github.com/FudanSELab/train-ticket/pulls)
 
 ## Information
 

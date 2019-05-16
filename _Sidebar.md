@@ -14,7 +14,7 @@
 
 ## Information
 
-* [Change Log]()
+* [Change Log](https://github.com/FudanSELab/train-ticket/wiki/Change-Log)
 
 ## Paper Reference
 * [ICSE](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)

@@ -7,7 +7,7 @@
 
 ## Communication
 
-* [FAQ]()
+* [FAQ](https://github.com/FudanSELab/train-ticket/wiki/FAQ)
 * [Submit an issue](https://github.com/FudanSELab/train-ticket/issues)
 * [Open a pull request](https://github.com/FudanSELab/train-ticket/pulls)
 

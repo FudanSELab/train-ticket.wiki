@@ -6,5 +6,17 @@ Welcome to the train-ticket wiki!
 | ![logo](https://github.com/liuZOZO/liuzozo.github.io/wiki/logo.png?w/580)  | FuDan University CodeWisdom Team |
 
 
-fudan software engineer team microservice
-首页说明现在就更新下，把开发方的介绍（复旦大学CodeWisdom Team）以及论文引用（ICSE Poster、TSE论文等）放上去，看看人家系统怎么写的。
+## introduction
+#### This project is ticket seller application in microservice architecture, including 40+ microservices
+
+*java，spring boot，spring cloud
+*nodejs，express
+*python，dijango
+*go，webgo
+
+#### Supported Cluster Orchestration
+* K8S + Istio
+* Docker Swarm
+* Docker-Compose
+
+#### runtime environment

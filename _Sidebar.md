@@ -18,6 +18,6 @@
 ## Paper Reference
 * [ICSE](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)
 * [ASE](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)
-* [TSE](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)
+* [TSC](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)
 
 

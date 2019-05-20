@@ -1,5 +1,5 @@
 
-## [0.0.2 - First Refactor](https://github.com/FudanSELab/train-ticket) (2019-02-17)
+## [0.0.2 - First Refactor](https://github.com/FudanSELab/train-ticket) (2019-05-20)
 
 #### Refactor Features
 * Change to Restful API

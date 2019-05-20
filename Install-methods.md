@@ -5,6 +5,8 @@ Methods of using trainticket
     (2) maven
     (3) docker
     (4) docker-compose
+    (5) k8s
+    (6) istio
 
 # Deploy Train Ticket with docker-compose
 

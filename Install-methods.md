@@ -27,7 +27,7 @@ Methods of using trainticket
     (1) Use the instruction: `docker-compose up` And wating for all services startup
 
  
-Deploy Train Ticket with k8s
+ 
 # Deploy Train Ticket on K8S
 
 ## Step 1: Build docker image

@@ -8,7 +8,7 @@ Deploy Train Ticket with the follow Methods
     (5) k8s
     (6) istio
 
-# docker-compose
+your should build your own docker images first!
 
 ## Step 1: Build docker image
     In this step, you will build the docker images.   
@@ -23,30 +23,14 @@ Deploy Train Ticket with the follow Methods
     (1) Use the instructions in Part1 in [Docker Tag&Upload.md] to tag your docker images.   
     (2) Use the instructions in Part2 in [Docker Tag&Upload.md] to upload the docker images.   
 
-## Step 3: Start the service
+After prepare images, than you can use the follow methods to setup it!
+
+# docker-compose
+    Start the service
     (1) Use the instruction: `docker-compose up` And wating for all services startup
 
- 
- 
 # K8S
-
-## Step 1: Build docker image 
-    In this step, you will build the docker image.   
-    (1) Move all directory whose name is start with "ts-" to your server.   
-    (2) Move pom.xml and docker-compose.xml to your server to the same directory with "ts-..." directories.   
-    (3) Open the terminal and enter the directory where pom.xml loacted.   
-    (4) Use the instruction: mvn clean package. And waiting for build success.   
-    (5) Use the instruction: docker-compose build. And waiting for build success.
-  
-     
-
-## Step 2: Upload docker image to docker registry
-    In this step, you will upload you docker image to your docker registry.   
-    (1) Use the instructions in Part1 in [Docker Tag&Upload.md] to tag your docker images.   
-    (2) Use the instructions in Part2 in [Docker Tag&Upload.md] to upload the docker images.   
-
-## Step 3: Deploy on K8S
-    In this step, you will deploy the Train-Ticket system on K8S.
+    Deploy the Train-Ticket system on K8S.
     (1) Move "ts-deployment-part1.yml", "ts-deployment-part2.yml", "ts-deployment-part3.yml".   
     (2) Use the instrcution "kubectl apply -f ts-deployment-part1.yml"   
     (3) Use the instrcution "kubectl apply -f ts-deployment-part2.yml"   

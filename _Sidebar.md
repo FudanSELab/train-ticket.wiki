@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [Home]()
+* [Home](https://github.com/FudanSELab/train-ticket/wiki)
 * [Install TrainTicket](https://github.com/FudanSELab/train-ticket/wiki/Install-methods)
   * [docker-compose](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#docker-commpose)
   * [k8s](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)

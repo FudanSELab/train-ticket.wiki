@@ -14,12 +14,12 @@ Deploy Train Ticket with docker-compose
     (5) Use the instruction: `docker-compose build.` And waiting for build success.
 
 ## Step 2: Upload docker image to docker registry
-    In this step, you will upload you docker image to your docker registry if you need.   
+    In this step, you will upload you docker image to your docker registry `if you need`.   
     (1) Use the instructions in Part1 in [Docker Tag&Upload.md] to tag your docker images.   
     (2) Use the instructions in Part2 in [Docker Tag&Upload.md] to upload the docker images.   
 
 ## Step 3: Start the service
-    (1) Use the instruction: docker-compose up And wating for all services startup
+    (1) Use the instruction: `docker-compose up` And wating for all services startup
 
 ## k8s
 dsds

@@ -1,4 +1,3 @@
-## Instructions
 
 ## Access the Train Ticket System in Browser 
 - before access, you can use "docker ps" to see which port you should access:  

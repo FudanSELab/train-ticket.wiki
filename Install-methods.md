@@ -26,7 +26,7 @@ your should build your own docker images first!
 After prepare images, than you can use the follow methods to setup it!
 
 # docker-compose
-    Start the service
+    Deploy the Train-Ticket system with docker-compose.
     (1) Use the instruction: `docker-compose up` And wating for all services startup
 
 # K8S

@@ -3,7 +3,6 @@
 * [Home]()
 * [Install TrainTicket](https://github.com/FudanSELab/train-ticket/wiki/Install-methods)
   * [docker-compose](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#docker-commpose)
-  * [docker swarm](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
   * [k8s](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
   * [k8s+istio](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
 * [Instructions](https://github.com/FudanSELab/train-ticket/wiki/Instructions)

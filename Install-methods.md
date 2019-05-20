@@ -25,6 +25,8 @@ your should build your own docker images first!
 
 After prepare images, than you can use the follow methods to setup it!
 
+Please use the yml  file in the directory deployment [deployment/docker-compsoe-v1.0] , [deployment/k8s-deployment-v1.0]
+
 # docker-compose
     Deploy the Train-Ticket system with docker-compose.
     (1) Use the instruction: `docker-compose up` And wating for all services startup

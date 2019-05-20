@@ -1,4 +1,4 @@
-Methods of using trainticket
+Deploy Train Ticket with the follow Methods  
 
 ## Local environment
     (1) jdk1.8
@@ -8,7 +8,7 @@ Methods of using trainticket
     (5) k8s
     (6) istio
 
-# Deploy Train Ticket with docker-compose <div id="docker-commpose"></div>
+#docker-compose
 
 ## Step 1: Build docker image
     In this step, you will build the docker images.   
@@ -28,7 +28,7 @@ Methods of using trainticket
 
  
  
-# Deploy Train Ticket on K8S  <div id="k8s"></div>
+#K8S
 
 ## Step 1: Build docker image 
     In this step, you will build the docker image.   

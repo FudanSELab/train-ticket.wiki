@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [Home - Introduce]()
+* [Home]()
 * [Install TrainTicket]()
   * [step1]()
   * [step2]()

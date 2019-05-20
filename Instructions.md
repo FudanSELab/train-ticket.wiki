@@ -26,7 +26,9 @@
    （6）Also you can modify you order information
   ![modify_ticket](./images/modify_ticket.png)
     (7) If you want search by different conditions such as quickest, cheapest and so on, you can use advanced search function
-  ![advanced_search](./images/advanced_search.png)  
+  ![advanced_search](./images/advanced_search.png)
+    (8) Simulated ticket collection
+  ![advanced_search](./images/ticket_collect.png) 
   
   
 ## Admin panel

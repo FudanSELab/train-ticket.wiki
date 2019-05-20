@@ -8,7 +8,7 @@ Deploy Train Ticket with the follow Methods
     (5) k8s
     (6) istio
 
-#docker-compose
+# docker-compose
 
 ## Step 1: Build docker image
     In this step, you will build the docker images.   
@@ -28,7 +28,7 @@ Deploy Train Ticket with the follow Methods
 
  
  
-#K8S
+# K8S
 
 ## Step 1: Build docker image 
     In this step, you will build the docker image.   

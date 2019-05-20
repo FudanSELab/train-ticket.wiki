@@ -8,9 +8,6 @@ Welcome to the train-ticket wiki!
 
 ## introduction
 #### This project is ticket seller application in microservice architecture, including 40+ microservices
-
-=========================
-
 - java，spring boot，spring cloud
 - nodejs，express
 - python，dijango

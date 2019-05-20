@@ -8,7 +8,7 @@ Methods of using trainticket
     (5) k8s
     (6) istio
 
-# Deploy Train Ticket with docker-compose
+# Deploy Train Ticket with docker-compose <div id="docker-commpose"></div>
 
 ## Step 1: Build docker image
     In this step, you will build the docker images.   
@@ -28,9 +28,9 @@ Methods of using trainticket
 
  
  
-# Deploy Train Ticket on K8S
+# Deploy Train Ticket on K8S  <div id="k8s"></div>
 
-## Step 1: Build docker image
+## Step 1: Build docker image 
     In this step, you will build the docker image.   
     (1) Move all directory whose name is start with "ts-" to your server.   
     (2) Move pom.xml and docker-compose.xml to your server to the same directory with "ts-..." directories.   

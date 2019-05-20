@@ -5,6 +5,7 @@
 * Change to Restful API
 * Add Spring Security 、 JWT to replace former single sign-on
 * Ticket Collect、Enter Station ui has been refacctored
+* Add Swagger API  document
 
 ---
 

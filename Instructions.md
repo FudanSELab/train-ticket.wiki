@@ -5,7 +5,7 @@
     on default. the port is 80  
     than you can use the ip of your server to access it.  
     Unless something unexpected, if you can see the main interface like below, congratulations!
-  ![main interface](https://raw.githubusercontent.com/microcosmx/train_ticket/master/image/main_interface.png)
+  ![main interface](./image/main_interface.png)
     
     
 ##  The Step of Buy Ticket

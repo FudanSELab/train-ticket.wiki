@@ -10,10 +10,8 @@
 ##  The Step of Buy Ticket
     (1) While access the main interface, Input the start city ,destination city, date and train type , And then click "search" button,
         you will get the tickets list , which is like the picture above.
-    (2) After select trip and seat type, Click "Booking" button, then it will show login dialog( or you can login before)
-        Just follow that step to login
-  ![client_login](./images/login.png)
-    (3) After login succeed, it will continue with the previous step, in this step, you must choose or add one Contacts,
+    (2) After select trip and seat type, Click "Booking" button ( make sure you have logged-in before)
+    (3) After you must choose or add one Contacts,
         And decide whether you need Assurance ,food , or consign, than you can click "Select" button.  
   ![select_contact](./images/select_contace.png)
     (4) After select,it will pop up a dialog for you to check whether the order information is correct, if so, then you can 

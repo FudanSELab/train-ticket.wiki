@@ -23,9 +23,10 @@ your should build your own docker images first!
     (1) Use the instructions in Part1 in [Docker Tag&Upload.md] to tag your docker images.   
     (2) Use the instructions in Part2 in [Docker Tag&Upload.md] to upload the docker images.   
 
-After prepare images, than you can use the follow methods to setup it!
+    
+    After prepare images, than you can use the follow methods to setup it!
 
-Please use the yml  file in the directory deployment [deployment/docker-compsoe-v1.0] , [deployment/k8s-deployment-v1.0]
+    Please use the yml  file in the directory deployment [deployment/docker-compsoe-v1.0] , [deployment/k8s-deployment-v1.0]
 
 # docker-compose
     Deploy the Train-Ticket system with docker-compose.

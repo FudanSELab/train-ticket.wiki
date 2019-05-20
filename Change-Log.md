@@ -1,12 +1,13 @@
 
-## [1.1.0 - Not only image](https://github.com/FudanSELab/train-ticket) (2019-02-17)
+## [0.0.2 - First Refactor](https://github.com/FudanSELab/train-ticket) (2019-02-17)
 
 #### Features
-* Add Restful API
+* Change to Restful API
 * Add Spring Security 、 JWT
+* Ticket Collect、Enter Station ui has been refacctored
 
 ---
 
-## [1.0.0 - TrainTicket, take off](https://github.com/FudanSELab/train-ticket) (2017-08-10)
+## [0.0.1 - TrainTicket, take off](https://github.com/FudanSELab/train-ticket) (2017-08-10)
 
 First public release.

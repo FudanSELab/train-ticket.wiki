@@ -28,8 +28,8 @@ After prepare images, than you can use the follow methods to setup it!
 
 
     Please use the yml  file in the directory `deployment`:
-    (1) [deployment/docker-compsoe-v1.0]
-    (2) [deployment/k8s-deployment-v1.0]
+    (1) [deployment/docker-compsoe-v0.0.2]
+    (2) [deployment/k8s-deployment-v0.0.2]
 
 # docker-compose
     Deploy the Train-Ticket system with docker-compose.

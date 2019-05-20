@@ -2,8 +2,8 @@
 
 * [Home]()
 * [Install TrainTicket](https://github.com/FudanSELab/train-ticket/wiki/Install-methods)
-  * [docker-compose](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#docker-commpose)
-  * [k8s](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#k8s)
+  * [docker-compose](https://github.com/FudanSELab/train-ticket/wiki/Install-methods)(#docker-commpose)
+  * [k8s](https://github.com/FudanSELab/train-ticket/wiki/Install-methods)(#k8s)
 
 ## Communication
 

@@ -2,8 +2,8 @@
 
 * [Home]()
 * [Install TrainTicket]()
-  * [step1]()
-  * [step2]()
+  * [docker-compose]()
+  * [k8s]()
 
 ## Communication
 

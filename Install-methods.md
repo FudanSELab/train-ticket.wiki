@@ -1,9 +1,12 @@
-# Deploy Train Ticket with docker-compose
+Methods of using trainticket
+
 ## Local environment
     (1) jdk1.8
     (2) maven
     (3) docker
     (4) docker-compose
+
+# Deploy Train Ticket with docker-compose
 
 ## Step 1: Build docker image
     In this step, you will build the docker images.   

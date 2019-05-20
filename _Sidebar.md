@@ -1,6 +1,6 @@
 ## Getting Started
 
-* [Getting Started with TrainTicket]()
+* [Home - Introduce]()
 * [Install TrainTicket]()
   * [step1]()
   * [step2]()

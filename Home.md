@@ -3,7 +3,7 @@ Welcome to the train-ticket wiki!
 
 | LOGO  | TEAM  | 
 | :--: | :--: |
-| ![logo](https://github.com/FudanSELab/train-ticket/wiki/images/logo.png?w/580)  | FuDan University CodeWisdom Team |
+| ![logo](https://github.com/FudanSELab/train-ticket/wiki/images/logo.png?w/580)  | [FuDan University CodeWisdom Team](http://bigcode.fudan.edu.cn/) |
 
 
 ## introduction

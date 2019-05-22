@@ -2,9 +2,9 @@
 ## [0.0.2 - First Refactor](https://github.com/FudanSELab/train-ticket) (2019-05-20)
 
 #### Refactor Features
-* Change to Restful API
-* Add Spring Security 、 JWT to replace former single sign-on
-* Ticket Collect、Enter Station ui has been refacctored
+* Migrate RESTful API to HTTP verbs Level (the level 2 of Richardson Maturity Model).
+* Using Json Web Token and http basic authentication for UAA.
+* Optimizing the UI/UX.
 * Add Swagger API  document
 
 ---

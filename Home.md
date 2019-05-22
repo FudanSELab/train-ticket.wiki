@@ -38,8 +38,9 @@ This project is a train ticket booking system based on microservice architecture
 ### Benchmarking Microservice Systems for Software Engineering Research
  Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chenjie Xu, Chao Ji, Wenyun Zhao<br/>
 [Benchmarking Microservice Systems for Software Engineering Research]()<br/>
-The 40th International Conference on Software Engineering (ICSE 2018, Poster).
-[dblp](https://dblp.uni-trier.de/rec/bibtex/conf/icse/ZhouPX0XJZ18)
+The 40th International Conference on Software Engineering (ICSE 2018, Poster).<br/>
+
+[dblp](https://dblp.uni-trier.de/rec/bibtex/conf/icse/ZhouPX0XJZ18) 
 
 ### Delta Debugging Microservice Systems
 Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Wenhai Li, Chao Ji, Dan Ding<br/>

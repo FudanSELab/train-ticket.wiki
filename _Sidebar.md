@@ -18,8 +18,8 @@
 * [Release Note](https://github.com/FudanSELab/train-ticket/wiki/Release-Note)
 
 ## Paper Reference
-* [ICSE](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)
-* [ASE](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)
-* [TSE](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)
+* [ICSE](https://ieeexplore.ieee.org/document/8580420)
+* [ASE](https://dl.acm.org/citation.cfm?doid=3238147.3240730)
+* [TSE](https://ieeexplore.ieee.org/document/8580420)
 
 

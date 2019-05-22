@@ -1,27 +1,8 @@
 
-### [Benchmarking Microservice Systems for Software Engineering Research](https://dl.acm.org/citation.cfm?doid=3183440.3194991)
- 
-@inproceedings{DBLP:conf/icse/ZhouPX0XJZ18,
-  author    = {Xiang Zhou and
-               Xin Peng and
-               Tao Xie and
-               Jun Sun and
-               Chenjie Xu and
-               Chao Ji and
-               Wenyun Zhao},
-  title     = {Benchmarking microservice systems for software engineering research},
-  booktitle = {Proceedings of the 40th International Conference on Software Engineering:
-               Companion Proceeedings, {ICSE} 2018, Gothenburg, Sweden, May 27 -
-               June 03, 2018},
-  pages     = {323--324},
-  year      = {2018},
-  crossref  = {DBLP:conf/icse/2018c},
-  url       = {https://doi.org/10.1145/3183440.3194991},
-  doi       = {10.1145/3183440.3194991},
-  timestamp = {Mon, 07 Jan 2019 07:14:05 +0100},
-  biburl    = {https://dblp.org/rec/bib/conf/icse/ZhouPX0XJZ18},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
-}
+### Benchmarking Microservice Systems for Software Engineering Research
+ Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chenjie Xu, Chao Ji, Wenyun Zhao
+[Benchmarking Microservice Systems for Software Engineering Research]()
+The 40th International Conference on Software Engineering (ICSE 2018, Poster).
 
 ### Delta Debugging Microservice Systems
 Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Wenhai Li, Chao Ji, Dan Ding<br/>

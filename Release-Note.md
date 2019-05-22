@@ -5,7 +5,7 @@
 * Migrate RESTful API to HTTP verbs Level (the level 2 of Richardson Maturity Model).
 * Using Json Web Token and http basic authentication for UAA.
 * Optimizing the UI/UX.
-* Add Swagger API  document
+* Add Swagger API  documents.
 
 ---
 

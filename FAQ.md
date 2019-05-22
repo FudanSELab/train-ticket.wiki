@@ -4,6 +4,6 @@ If you use k8s, please make sure you have at least four Linux servers.
 
 ---
 
-### I cannot download an image.
+### Can not download an image.
 Please use domestic mirror source.
 

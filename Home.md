@@ -31,7 +31,7 @@ Welcome to the train-ticket wiki!
 
 ## Information
 
-* [Change Log](https://github.com/FudanSELab/train-ticket/wiki/Change-Log)
+* [Release Note](https://github.com/FudanSELab/train-ticket/wiki/Release-Note)
 
 ## Paper Reference
 * [ICSE](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)

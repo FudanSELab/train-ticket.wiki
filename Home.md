@@ -3,11 +3,11 @@ Welcome to the train-ticket wiki!
 
 | LOGO  | TEAM  | 
 | :--: | :--: |
-| ![logo](https://github.com/FudanSELab/train-ticket/wiki/images/logo.png?w/580)  | [FuDan University CodeWisdom Team](http://bigcode.fudan.edu.cn/) |
+| ![logo](https://github.com/FudanSELab/train-ticket/wiki/images/logo.png?w/580)  | [Fudan University CodeWisdom Team](http://bigcode.fudan.edu.cn/) |
 
 
-## introduction
-#### This project is ticket seller application in microservice architecture, including 40+ microservices
+## Introduction
+#### This project is a train ticket booking system based on microservice architecture which contains 41 microservices.
 - java - spring boot，spring cloud
 - nodejs - express
 - python - dijango
@@ -39,4 +39,4 @@ Welcome to the train-ticket wiki!
 * [TSC](https://github.com/FudanSELab/train-ticket/wiki/Paper-Reference)
 
 
-If you have any good suggestions, please feel free to let us know, Thank you!
+If you have any any questions, please feel free to contact us, thanks!

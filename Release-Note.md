@@ -9,6 +9,6 @@
 
 ---
 
-## [0.0.1 - TrainTicket, take off](https://github.com/FudanSELab/train-ticket) (2017-08-10)
+## [0.0.1 - TrainTicket, kick off](https://github.com/FudanSELab/train-ticket) (2017-08-10)
 
 First public release.

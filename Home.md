@@ -8,10 +8,10 @@ Welcome to the train-ticket wiki!
 
 ## Introduction
 #### This project is a train ticket booking system based on microservice architecture which contains 41 microservices.
-- java - spring boot，spring cloud
-- nodejs - express
-- python - dijango
-- go - webgo
+- Java - Spring Boot, Spring Cloud
+- Node.js - Express
+- Python - Django
+- Go - Webgo
 
 
 ## Getting Started

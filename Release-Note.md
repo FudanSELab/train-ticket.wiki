@@ -11,4 +11,4 @@
 
 ## [0.0.1 - TrainTicket kicking off](https://github.com/FudanSELab/train-ticket) (2017-08-10)
 
-First public release.
+* Open Source.

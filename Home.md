@@ -7,7 +7,7 @@ Welcome to the train-ticket wiki!
 
 
 ## Introduction
-This project is a train ticket booking system based on microservice architecture which contains 41 microservices. The programming languages and frameworks it used are as below:
+This project is a train ticket booking system based on microservice architecture which contains 41 microservices. The programming languages and frameworks it used are as below.
 - Java - Spring Boot, Spring Cloud
 - Node.js - Express
 - Python - Django

@@ -51,5 +51,3 @@ Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Wenhai Li, Chao Ji, Dan Ding<br/>
 [Fault Analysis and Debugging of Microservice Systems_Industrial Survey, Benchmark System, and Empirical Study](https://ieeexplore.ieee.org/document/8580420)<br/>
  The IEEE Transactions on Software Engineering (TSE 2018) 
 
-
-If you have any any questions, please feel free to contact us, thanks!

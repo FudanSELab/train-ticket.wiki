@@ -12,7 +12,7 @@ This project is a train ticket booking system based on microservice architecture
 - Node.js - Express
 - Python - Django
 - Go - Webgo
-
+- DB - Mongo、MySQL
 
 ## Getting Started
 

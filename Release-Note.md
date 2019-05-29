@@ -6,7 +6,7 @@
 * Using Json Web Token and http basic authentication for UAA.
 * Optimizing the UI/UX.
 * Add Swagger API  documents.
-
+- - bug fix
 ---
 
 ## [0.0.1 - TrainTicket kicking off](https://github.com/FudanSELab/train-ticket) (2017-08-10)

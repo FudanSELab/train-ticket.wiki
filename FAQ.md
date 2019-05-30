@@ -3,7 +3,13 @@
 * If you use k8s (+istio), please make sure you have at least four same configuration Linux servers.
 
 ---
+### User Name And Password
 
+- User: fdse_microservice  、111111
+
+- Admin: admin   、  222222
+
+---
 ### Can not download an image.
 Please use domestic mirror source.
 

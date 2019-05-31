@@ -1,4 +1,4 @@
-Welcome to the train-ticket wiki!
+Welcome to the Train Ticket wiki!
 
 
 | LOGO  | TEAM  | 

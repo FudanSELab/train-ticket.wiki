@@ -53,5 +53,6 @@ Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Wenhai Li, Chao Ji, Dan Ding<br/>
 
 ###  Latent Error Prediction and Fault Localization for Microservice Applications by Learning from System Trace Logs
 Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chao Ji, Dewei Liu, Qilin Xiang and Chuan He<br/> 
+[Latent Error Prediction and Fault Localization for Microservice Applications by Learning from System Trace Logs](#)<br/>
 The ESEC/FSE 2019 (FSE  2019) 
 

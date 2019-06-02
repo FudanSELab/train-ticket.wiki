@@ -51,3 +51,7 @@ Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Wenhai Li, Chao Ji, Dan Ding<br/>
 [Fault Analysis and Debugging of Microservice Systems:Industrial Survey, Benchmark System, and Empirical Study](https://ieeexplore.ieee.org/document/8580420)<br/>
  The IEEE Transactions on Software Engineering (TSE 2018) 
 
+###  Latent Error Prediction and Fault Localization for Microservice Applications by Learning from System Trace Logs
+Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chao Ji, Dewei Liu, Qilin Xiang and Chuan He<br/> 
+The ESEC/FSE 2019 (FSE  2019) 
+

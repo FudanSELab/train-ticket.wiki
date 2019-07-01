@@ -1,6 +1,7 @@
 ### Tag and Push Docker images
 > Use your own docker hub or personal registry, The address of my docker registry is 10.x.x.x:5000. 
 - while you use docker-compose build , you will get all images start with `ts/ts-` 
+- If you use docker hub，it will be `your_docker_hub_name`/ts-ui-dashboard
 
 #### Tag 
 ```

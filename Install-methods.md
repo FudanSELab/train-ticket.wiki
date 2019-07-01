@@ -20,8 +20,7 @@ your should build your own docker image first!
 
 ## Step 2: Upload docker image to docker registry
     In this step, you will upload you docker image to your docker registry `if you need`.   
-    (1) Use the instructions in Part1 in [Docker Tag&Upload.md] to tag your docker images.   
-    (2) Use the instructions in Part2 in [Docker Tag&Upload.md] to upload the docker images.   
+    [Tag and Push Docker Images](https://github.com/FudanSELab/train-ticket/wiki/Tag_push_images)
 
     
 After prepare images, than you can use the follow methods to setup it!

@@ -8,7 +8,7 @@
     (5) k8s
     (6) istio
 
-> your should `build your own docker images` first!
+> You should `build your own docker images` first!
 
 ## Step 1: Build docker image
     In this step, you will build the docker images.   

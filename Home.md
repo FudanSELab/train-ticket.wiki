@@ -22,7 +22,7 @@
   * [k8s](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
   * [k8s+istio](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
 * [Instructions](https://github.com/FudanSELab/train-ticket/wiki/Instructions)
-* [Tag&Push Images](https://github.com/FudanSELab/train-ticket/wiki/Tag_push_images)
+* [Tag&Push Images](https://github.com/FudanSELab/train-ticket/wiki/Tag-and-Push)
 
 ## Communication
 

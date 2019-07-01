@@ -20,7 +20,7 @@
 
 ## Step 2: Upload docker image to docker registry
 > In this step, you will upload your docker image to your docker registry `if you need`.   
-* [Tag and Push Docker Images](https://github.com/FudanSELab/train-ticket/wiki/Tag_push_images)
+* [Tag and Push Docker Images](https://github.com/FudanSELab/train-ticket/wiki/Tag-and-Push)
 
     
 After prepare images, than you can use the follow methods to setup it!

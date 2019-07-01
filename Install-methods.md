@@ -19,7 +19,7 @@
     (5) Use the instruction: `docker-compose build.` And waiting for build success.
 
 ## Step 2: Upload docker image to docker registry
-> In this step, you will upload you docker image to your docker registry `if you need`.   
+> In this step, you will upload your docker image to your docker registry `if you need`.   
 * [Tag and Push Docker Images](https://github.com/FudanSELab/train-ticket/wiki/Tag_push_images)
 
     

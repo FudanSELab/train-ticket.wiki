@@ -7,7 +7,11 @@
   * [k8s+istio](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
 * [Instructions](https://github.com/FudanSELab/train-ticket/wiki/Instructions)
 * [Tag&Push Images](https://github.com/FudanSELab/train-ticket/wiki/Tag-and-Push)
-
+* [Monitoring Mechanism]
+  * [Jaeger](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#docker-commpose)
+  * [Prometheus](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
+  * [Zipkin](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
+  
 ## Communication
 
 * [FAQ](https://github.com/FudanSELab/train-ticket/wiki/FAQ)

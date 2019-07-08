@@ -11,7 +11,7 @@
 
 ---
 ### ts-voucher-service can not connect ts-voucher-mysql .
-Please check [ISSUE](https://github.com/FudanSELab/train-ticket/issues/32).
+Please check [ISSUE](https://github.com/FudanSELab/train-ticket/issues/32) and your isito version.
 
 ---
 ### Can not download an image.

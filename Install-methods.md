@@ -6,7 +6,7 @@
     (3) docker
     (4) docker-compose
     (5) k8s
-    (6) istio `1.0.0`
+    (6) istio `v1.0.0`
 
 > You should `build your own docker images` first!
 

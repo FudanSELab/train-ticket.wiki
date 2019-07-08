@@ -10,6 +10,10 @@
 - Admin: admin   、  222222
 
 ---
+### ts-voucher-mysql can not connect ts-voucher-mysql .
+Please check issue.
+
+---
 ### Can not download an image.
 Please use domestic mirror source.
 

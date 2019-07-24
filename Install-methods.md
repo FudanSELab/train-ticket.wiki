@@ -16,7 +16,7 @@
     (2) Move pom.xml and docker-compose.xml to your server to the same directory with "ts-..." directories.   
     (3) Open the terminal and enter the directory where pom.xml loacted.   
     (4) Use the instruction: `mvn clean package`. And waiting for build success.   
-    (5) Use the instruction: `docker-compose build.` And waiting for build success.
+    (5) Use the instruction: `docker-compose build`. And waiting for build success.
 
 ## Step 2: Upload docker image to docker registry
 > In this step, you will upload your docker image to your docker registry `if you need`.   

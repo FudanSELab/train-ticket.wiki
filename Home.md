@@ -27,7 +27,10 @@
   * [Zipkin](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Zipkin)
   * [Jaeger](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Jaeger)
   * [Prometheus](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Prometheus)
- 
+
+## Industrial Fault
+
+* [Fault Description](https://github.com/FudanSELab/train-ticket/wiki/Fault-Description) 
 
 ## Communication
 

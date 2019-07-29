@@ -14,7 +14,7 @@
 
 ## Industrial Fault
 
-* [Fault Description](https://github.com/FudanSELab/train-ticket/wiki/FAQ)
+* [Fault Description](https://github.com/FudanSELab/train-ticket/wiki/Fault-Description)
 
 ## Communication
 

@@ -6,7 +6,7 @@
 ## Access the Train Ticket System in Browser 
 
 
-- You can use "docker ps" to see which port you should access:  
+- You can use "docker ps" to see which UI port you should visit:  
     on default. the port is 80  
     than you can use the ip of your server to visit it.  
     Unless something unexpected, if you can see the main interface like below, congratulations!

@@ -3,7 +3,7 @@
 - User: fdse_microservice 、111111
 - Admin: admin 、 222222
 
-## Access the Train Ticket System in Browser 
+## Visit the Train Ticket System in Browser 
 
 
 - You can use "docker ps" to see which UI port you should visit:  

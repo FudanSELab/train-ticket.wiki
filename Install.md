@@ -1,4 +1,4 @@
-> Deploy Train Ticket with the following Step  
+> Deploy Train Ticket with the following step  
 
 ## Local environment
     (1) jdk1.8

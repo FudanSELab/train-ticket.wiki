@@ -8,7 +8,7 @@
 
 - You can use "docker ps" to see which port you should access:  
     on default. the port is 80  
-    than you can use the ip of your server to access it.  
+    than you can use the ip of your server to visit it.  
     Unless something unexpected, if you can see the main interface like below, congratulations!
   ![main interface](./images/main_interface.png)
     

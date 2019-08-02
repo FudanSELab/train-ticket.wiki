@@ -34,4 +34,4 @@ kubectl apply -f quickstart-ts-deployment-part1.yml
 kubectl apply -f quickstart-ts-deployment-part2.yml
 kubectl apply -f quickstart-ts-deployment-part3.yml
 ```
-You can access the homepage at [node IP]:32677 now.
+You can access the homepage at [Node IP]:32677 now.

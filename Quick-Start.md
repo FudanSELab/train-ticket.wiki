@@ -8,14 +8,29 @@
     (2) docker-compose
 
 ## Getting started
-```
-$ git clone https://github.com/FudanSELab/train-ticket.git
-$ cd train-ticket/
-$ docker-compose -f docker-compose-quickstart.yml up
+```bash
+git clone https://github.com/FudanSELab/train-ticket.git
+
+cd train-ticket/
+
+# using docker-compose to start services.
+docker-compose -f quickstart-docker-compose.yml up
 ```
 
 # Using Kubernetes
 
 ## Prerequisite
     (1) docker
-    (2) kubernetes
+    (2) docker-compose
+    (3) kubernetes
+
+## Getting started
+```bash
+git clone https://github.com/FudanSELab/train-ticket.git
+
+cd deployment/quickstart-k8s-deployment-v0.0.2/
+
+kubectl apply -f quickstart-ts-deployment-part1.yml
+kubectl apply -f quickstart-ts-deployment-part2.yml
+kubectl apply -f quickstart-ts-deployment-part3.yml
+```

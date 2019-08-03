@@ -1,6 +1,12 @@
 
 
-[Industrial Fault Description & Code](https://github.com/FudanSELab/train-ticket-fault-replicate)
+
+
+## Fault Replication Branches list (22): You can check the fault replication details on following branches of this git repository. 
+> [Industrial Fault Description & Code](https://github.com/FudanSELab/train-ticket-fault-replicate)
+
+
+---
 
 ### F1: ts-error-process-seq-F1
 #### Industrial fault description:

@@ -31,6 +31,6 @@
 * [ICSE](https://ieeexplore.ieee.org/document/8449560)
 * [ASE](https://dl.acm.org/citation.cfm?doid=3238147.3240730)
 * [TSE](https://ieeexplore.ieee.org/document/8580420)
-* [FSE](#)
+* [FSE](https://cspengxin.github.io/publications/icse18poster-microservices.pdf)
 
 

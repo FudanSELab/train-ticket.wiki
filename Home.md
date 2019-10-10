@@ -56,13 +56,14 @@ Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Wenhai Li, Chao Ji, Dan Ding<br/>
 [Delta Debugging Microservice Systems](https://dl.acm.org/citation.cfm?doid=3238147.3240730)<br/>
 The 33rd IEEE/ACM International Conference on Automated Software Engineering (ASE 2018) 
 
-###  Fault Analysis and Debugging of Microservice Systems:Industrial Survey, Benchmark System, and Empirical Study
-Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Wenhai Li, Chao Ji, Dan Ding<br/>
-[Fault Analysis and Debugging of Microservice Systems:Industrial Survey, Benchmark System, and Empirical Study](https://ieeexplore.ieee.org/document/8580420)<br/>
- The IEEE Transactions on Software Engineering (TSE 2018) 
+Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chao Ji, Wenhai Li, and Dan Ding. <br/>
+**Fault Analysis and Debugging of Microservice Systems: Industrial Survey, Benchmark System, and Empirical Study.** <br/>
+[IEEE Transactions on Software Engineering](https://www.computer.org/web/tse) , To appear. 
+Download: [[PDF](https://cspengxin.github.io/publications/tse19-msdebugging.pdf)] 
+
 
 Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chao Ji, Dewei Liu, Qilin Xiang, and Chuan He. <br/>
-**Latent Error Prediction and Fault Localization for Microservice Applications by Learning from System Trace Logs**<br/>
+**Latent Error Prediction and Fault Localization for Microservice Applications by Learning from System Trace Logs.**<br/>
 In Proceedings of the 27th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering ([ESEC/FSE 2019](https://esec-fse19.ut.ee/)) , Tallinn, Estonia, August 2019. <br/>
 Download: [[PDF](https://cspengxin.github.io/publications/fse19-zhou-microservice.pdf)] [[BibTeX](https://dblp.uni-trier.de/rec/bibtex/conf/sigsoft/Zhou0X0JLXH19)] 
 

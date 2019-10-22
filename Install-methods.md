@@ -36,10 +36,9 @@ After prepare images, than you can use the follow methods to setup it!
 
 # K8S
     Deploy the Train-Ticket system on K8S.
-    (1) Move "ts-deployment-part1.yml", "ts-deployment-part2.yml", "ts-deployment-part3.yml".   
-    (2) Use the instrcution "kubectl apply -f ts-deployment-part1.yml"   
-    (3) Use the instrcution "kubectl apply -f ts-deployment-part2.yml"   
-    (4) Use the instrcution "kubectl apply -f ts-deployment-part3.yml"   
+    (1) kubectl apply -f ts-deployment-part1.yml   
+    (2) kubectl apply -f ts-deployment-part2.yml
+    (3) kubectl apply -f ts-deployment-part3.yml  
 
 # K8S+istio
     Deploy the Train-Ticket system on K8S with istio. 

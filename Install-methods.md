@@ -8,9 +8,12 @@
     (5) k8s `v1.14`
     (6) istio `v1.0.0`
 
-> You should `build your own docker images` first!
+>  - If you use docker-compose, please make sure you have at least 24G memory 50G disk in Linux.
+>  - If you use k8s (+istio), please make sure you have at least four same configuration Linux servers.
 
 ## Step 1: Build docker image
+> You should `build your own docker images` first!
+
     In this step, you will build the docker images.   
     (1) Move all directory whose name is start with "ts-" to your server.   
     (2) Move pom.xml and docker-compose.xml to your server to the same directory with "ts-..." directories.   

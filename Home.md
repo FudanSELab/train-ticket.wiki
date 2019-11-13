@@ -55,7 +55,7 @@ Download: [[PDF](https://cspengxin.github.io/publications/fse19-zhou-microservic
 
 Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chao Ji, Wenhai Li, and Dan Ding. <br/>
 **Fault Analysis and Debugging of Microservice Systems: Industrial Survey, Benchmark System, and Empirical Study.** <br/>
-[IEEE Transactions on Software Engineering](https://www.computer.org/web/tse) , To appear. <img src="./images/cup.png" width="30" hegiht="30" align=center /><font color=red size=4>TSE Best Paper Award for 2018</font><br/> 
+[IEEE Transactions on Software Engineering](https://www.computer.org/web/tse) , To appear. <img src="./images/cup.png" width="25" hegiht="25" align=center /><font color="#FF0000" size=4>TSE Best Paper Award for 2018</font><br/> 
 Download: [[PDF](https://cspengxin.github.io/publications/tse19-msdebugging.pdf)] 
 
 <br/>

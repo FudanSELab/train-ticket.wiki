@@ -1,7 +1,7 @@
 > Welcome to the Train Ticket wiki!
 
 
-| LOGO  | TEAM  | 
+| LOGO  | TEAM  |
 | :--: | :--: |
 | ![logo](https://github.com/FudanSELab/train-ticket/wiki/images/logo.png?w/580)  | [Fudan University CodeWisdom Team](http://bigcode.fudan.edu.cn/) |
 
@@ -55,7 +55,7 @@ Download: [[PDF](https://cspengxin.github.io/publications/fse19-zhou-microservic
 
 Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chao Ji, Wenhai Li, and Dan Ding. <br/>
 **Fault Analysis and Debugging of Microservice Systems: Industrial Survey, Benchmark System, and Empirical Study.** <br/>
-[IEEE Transactions on Software Engineering](https://www.computer.org/web/tse) , To appear.<br/> 
+[IEEE Transactions on Software Engineering](https://www.computer.org/web/tse) , To appear. !<img src="./images/cup.png" width="30" hegiht="30" align=center />$\color{red}{TSE  Best  Paper  Award  for  2018} $<br/> 
 Download: [[PDF](https://cspengxin.github.io/publications/tse19-msdebugging.pdf)] 
 
 <br/>

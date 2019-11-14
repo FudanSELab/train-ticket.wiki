@@ -55,17 +55,16 @@
 
 ## Paper Reference
 
-
 Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chao Ji, Dewei Liu, Qilin Xiang, and Chuan He. <br/>
 **Latent Error Prediction and Fault Localization for Microservice Applications by Learning from System Trace Logs.**<br/>
 In Proceedings of the 27th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering ([ESEC/FSE 2019](https://esec-fse19.ut.ee/)) , Tallinn, Estonia, August 2019. <br/>
 Download: [[PDF](https://cspengxin.github.io/publications/fse19-zhou-microservice.pdf)] [[BibTeX](https://dblp.uni-trier.de/rec/bibtex/conf/sigsoft/Zhou0X0JLXH19)] 
 
-<br/>
+<br/>  
 
 Xiang Zhou, Xin Peng, Tao Xie, Jun Sun, Chao Ji, Wenhai Li, and Dan Ding. <br/>
 **Fault Analysis and Debugging of Microservice Systems: Industrial Survey, Benchmark System, and Empirical Study.** <br/>
-[IEEE Transactions on Software Engineering](https://www.computer.org/web/tse) , To appear.    <img src="./images/cup.png" width="25" hegiht="25" align=center /><font color="#FF0000" size=5>TSE Best Paper Award for 2018</font><br/> 
+[IEEE Transactions on Software Engineering](https://www.computer.org/web/tse) , To appear.    <img src="./images/cup.png" width="25" hegiht="25" align=center /><img src="./images/tse-best-paper-award.png"  hegiht="20px"/><br/> 
 Download: [[PDF](https://cspengxin.github.io/publications/tse19-msdebugging.pdf)] 
 
 <br/>

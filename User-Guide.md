@@ -10,7 +10,7 @@
 ## Visit the Train Ticket System in Browser 
 
 
-- If you deploy this system by using `docker`or`docker-compose`，you can visit it via `serverIP:80` in your browser. 
+- If you deploy this system by using `docker`or`docker-compose`，you can visit it via `serverIP:8080` in your browser. 
 - If you deploy this system by using `k8s`，you can visit it via `serverIP:32677` in your browser.  
     Unless something unexpected happens,  you can see the main interface like below, congratulations!  
     ![main interface](./images/main_interface.png)  

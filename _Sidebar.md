@@ -6,7 +6,7 @@
   * [docker-compose](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#docker-commpose)
   * [k8s](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
   * [k8s+istio](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
-* [Instructions](https://github.com/FudanSELab/train-ticket/wiki/Instructions)
+* [User Guide](https://github.com/FudanSELab/train-ticket/wiki/Instructions)
 * [Tag&Push Images](https://github.com/FudanSELab/train-ticket/wiki/Tag-and-Push)
 * [Monitoring Mechanism](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Zipkin)
   * [Zipkin](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Zipkin)

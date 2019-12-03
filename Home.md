@@ -28,7 +28,7 @@
   * [How to buy ticket](https://github.com/FudanSELab/train-ticket/wiki/User-Guide#how-to-buy-tickets)
   * [How to administer](https://github.com/FudanSELab/train-ticket/wiki/User-Guide#how-to-administer)
   * [How to access swagger-ui](https://github.com/FudanSELab/train-ticket/wiki/User-Guide#how-to-access-swagger-ui)
-* [Service-Guide&API-Reference](https://github.com/FudanSELab/train-ticket/wiki/Service-Guide-and-API-Reference)
+* [Service Guide&API Reference](https://github.com/FudanSELab/train-ticket/wiki/Service-Guide-and-API-Reference)
 * [Monitoring Mechanism](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Zipkin)
   * [Zipkin](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Zipkin)
   * [Jaeger](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Jaeger)

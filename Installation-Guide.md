@@ -14,12 +14,16 @@
 ## Step 1: Build docker image
 > You should `build your own docker images` first!
 
-    In this step, you will build the docker images.   
-    (1) Move all directory whose name is start with "ts-" to your server.   
-    (2) Move pom.xml and docker-compose.xml to your server to the same directory with "ts-..." directories.   
-    (3) Open the terminal and enter the directory where pom.xml loacted.   
-    (4) Use the instruction: `mvn clean package`. And waiting for build success.   
-    (5) Use the instruction: `docker-compose build`. And waiting for build success.
+In this step, you will build the docker images.  
+```bash
+# 1. clone the repository
+git clone https://github.com/FudanSELab/train-ticket.git
+cd train-ticket
+# 2. build the application
+mvn clean package
+# 3. build the docker images
+docker-compose build
+```
 
 ## Step 2: Upload docker image to docker registry
 > In this step, you will upload your docker image to your docker registry `if you need`.   

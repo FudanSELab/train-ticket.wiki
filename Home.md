@@ -17,19 +17,26 @@
 ## Getting Started
 
 * [Home](https://github.com/FudanSELab/train-ticket/wiki)
+
 * [Quick Start](https://github.com/FudanSELab/train-ticket/wiki/Quick-Start)
+
 * [Install TrainTicket](https://github.com/FudanSELab/train-ticket/wiki/Install-methods)
   * [docker-compose](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#docker-commpose)
   * [k8s](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
   * [k8s+istio](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
+  
 * [Tag&Push Images](https://github.com/FudanSELab/train-ticket/wiki/Tag-and-Push)
+
 * [User Guide](https://github.com/FudanSELab/train-ticket/wiki/User-Guide)
   * [Visit in broswer](https://github.com/FudanSELab/train-ticket/wiki/User-Guide#visit-the-train-ticket-system-in-browser)
   * [How to buy ticket](https://github.com/FudanSELab/train-ticket/wiki/User-Guide#how-to-buy-tickets)
   * [How to administer](https://github.com/FudanSELab/train-ticket/wiki/User-Guide#how-to-administer)
   * [How to access swagger-ui](https://github.com/FudanSELab/train-ticket/wiki/User-Guide#how-to-access-swagger-ui)
+  
 * [Service Guide&API Reference](https://github.com/FudanSELab/train-ticket/wiki/Service-Guide-and-API-Reference)
+
 * [Monitoring Mechanism](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Zipkin)
+  * [EFK](https://github.com/FudanSELab/train-ticket/blob/master/deployment/efk-deployment/README.md)
   * [Zipkin](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Zipkin)
   * [Jaeger](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Jaeger)
   * [Prometheus](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Prometheus)

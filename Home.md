@@ -20,10 +20,10 @@
 
 * [Quick Start](https://github.com/FudanSELab/train-ticket/wiki/Quick-Start)
 
-* [Install TrainTicket](https://github.com/FudanSELab/train-ticket/wiki/Install-methods)
-  * [docker-compose](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#docker-commpose)
-  * [k8s](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
-  * [k8s+istio](https://github.com/FudanSELab/train-ticket/wiki/Install-methods/#K8S)
+* [Install TrainTicket](https://github.com/FudanSELab/train-ticket/wiki/Installation-Guide)
+  * [docker-compose](https://github.com/FudanSELab/train-ticket/wiki/Installation-Guide/#docker-commpose)
+  * [k8s](https://github.com/FudanSELab/train-ticket/wiki/Installation-Guide/#K8S)
+  * [k8s+istio](https://github.com/FudanSELab/train-ticket/wiki/Installation-Guide/#K8S)
   
 * [Tag&Push Images](https://github.com/FudanSELab/train-ticket/wiki/Tag-and-Push)
 

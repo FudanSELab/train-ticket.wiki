@@ -20,7 +20,7 @@ In this step, you will build the docker images.
 git clone https://github.com/FudanSELab/train-ticket.git
 cd train-ticket
 # 2. build the application
-mvn clean package
+mvn clean package -Dmaven.test.skip=true
 # 3. build the docker images
 docker-compose build
 ```

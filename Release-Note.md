@@ -1,3 +1,10 @@
+## [0.0.4 - Upgrade](https://github.com/FudanSELab/train-ticket) (2020-05-19)
+#### New Features
+* Add unit test.
+* Integrate Hystrix for fault isolation.
+* Add DevOps(CI/CD、Monitor) solution.
+* Fix some bugs.
+---
 ## [0.0.3 - Second Refactor](https://github.com/FudanSELab/train-ticket) (2019-12-13)
 #### Refactor Features
 * Add the necessary introductory documentation.

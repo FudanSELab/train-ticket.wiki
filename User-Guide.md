@@ -43,7 +43,7 @@
 
 ## How to Access Swagger UI
 
-Swagger is a tool which can automatically generate API document online. And swagger has been integrated into our system. We can access swagger ui after successful deployment.
+Swagger is a tool which can automatically generate API document online. And swagger has been integrated into our system. We can access swagger ui after successful docker-compose deployment.
 
 1. You can choose a microservice and find its expose port of container by `docker ps`or other command.
 

@@ -9,12 +9,12 @@
 
 ## Getting started
 ```bash
-git clone https://github.com/FudanSELab/train-ticket.git
+git clone --depth=1 https://github.com/FudanSELab/train-ticket.git
 
 cd train-ticket/
 
 # using docker-compose to start services.
-docker-compose -f quickstart-docker-compose.yml up
+docker-compose -f deployment/docker-compose-manifests/quickstart-docker-compose.yml up
 ```
 You can access the homepage at [http://localhost:8080](http://localhost:8080) now.
 # Using Kubernetes
@@ -26,9 +26,10 @@ You can access the homepage at [http://localhost:8080](http://localhost:8080) no
 
 ## Getting started
 ```bash
-git clone https://github.com/FudanSELab/train-ticket.git
+git clone --depth=1 https://github.com/FudanSELab/train-ticket.git
 
-cd deployment/quickstart-k8s-deployment-v0.0.2/
+cd deployment/kubernetes-manifests/quickstart-k8s
+
 
 kubectl apply -f quickstart-ts-deployment-part1.yml
 kubectl apply -f quickstart-ts-deployment-part2.yml

@@ -36,7 +36,7 @@
 * [Service Guide&API Reference](https://github.com/FudanSELab/train-ticket/wiki/Service-Guide-and-API-Reference)
 
 * [Monitoring Mechanism](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Zipkin)
-  * [EFK](https://github.com/FudanSELab/train-ticket/blob/master/deployment/efk-deployment/README.md)
+  * [EFK](https://github.com/FudanSELab/train-ticket/blob/master/deployment/kubernetes-manifests/efk-deployment/README.md)
   * [Zipkin](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Zipkin)
   * [Jaeger](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Jaeger)
   * [Prometheus](https://github.com/FudanSELab/train-ticket/wiki/Monitoring-Mechanism/#Prometheus)

@@ -624,28 +624,27 @@ This service provide API to preserve other train's ticket.
 ***
 Main APIs:
 
-| URI  |  Http Method | Description | 
-| --- | --- | --- |
-| /api/v1/preserveotherservice/preserveOther | POST | preserve ticket 
+| URI                                        | Http Method | Description     |
+| ------------------------------------------ | ----------- | --------------- |
+| /api/v1/preserveotherservice/preserveOther | POST        | preserve ticket |
 
 ***
 
 Main Invocations:
 
-| Service | URI | Method | Description |
-| --- | --- | --- | --- |
-| ts-ticketinfo-service | /api/v1/ticketinfoservice/ticketinfo | POST | query ticket info |
-| ts-seat-service | /api/v1/seatservice/seats | POST | dispatch seat for this order |
-| ts-notification-service | /api/v1/notifyservice/notification/order_cancel_success | POST |send email |
-| ts-user-service | /api/v1/userservice/users/id/ + accountId | GET | get account info |
-| ts-assurance-service | /api/v1/assuranceservice/assurances/ + assuranceType + / + orderId | GET | get assurance result |
-| ts-station-service | /api/v1/stationservice/stations/id/ + stationName | GET |query station id |
-| ts-security-service | /api/v1/securityservice/securityConfigs/ + accountId | GET | check security config |
-| ts-travel2-service | /api/v1/travel2service/trip_detail | POST | get trip detail result |
-| ts-contacts-service | /api/v1/contactservice/contacts/+contactsId | GET | get contacts by Id |
-| ts-order-other-service | /api/v1/orderOtherService/orderOther | POST | create order |
-| ts-food-service | /api/v1/foodservice/orders | POST | order food |
-| ts-consign-service | /api/v1/consignservice/consigns | POST | create consign entity |
+| Service                 | URI                                                          | Method | Description                  |
+| ----------------------- | ------------------------------------------------------------ | ------ | ---------------------------- |
+| ts-ticketinfo-service   | /api/v1/ticketinfoservice/ticketinfo                         | POST   | query ticket info            |
+| ts-seat-service         | /api/v1/seatservice/seats                                    | POST   | dispatch seat for this order |
+| ts-user-service         | /api/v1/userservice/users/id/ + accountId                    | GET    | get account info             |
+| ts-assurance-service    | /api/v1/assuranceservice/assurances/ + assuranceType + / + orderId | GET    | get assurance result         |
+| ts-station-service      | /api/v1/stationservice/stations/id/ + stationName            | GET    | query station id             |
+| ts-security-service     | /api/v1/securityservice/securityConfigs/ + accountId         | GET    | check security config        |
+| ts-travel2-service      | /api/v1/travel2service/trip_detail                           | POST   | get trip detail result       |
+| ts-contacts-service     | /api/v1/contactservice/contacts/+contactsId                  | GET    | get contacts by Id           |
+| ts-order-other-service  | /api/v1/orderOtherService/orderOther                         | POST   | create order                 |
+| ts-food-service         | /api/v1/foodservice/orders                                   | POST   | order food                   |
+| ts-consign-service      | /api/v1/consignservice/consigns                              | POST   | create consign entity        |
 
 
 
@@ -659,28 +658,27 @@ This service provide API to preserve train's ticket.
 ***
 Main APIs:
 
-| URI  |  Http Method | Description | 
-| --- | --- | --- |
-| /api/v1/preserveservice/preserve | POST |  preserve ticket 
+| URI                              | Http Method | Description     |
+| -------------------------------- | ----------- | --------------- |
+| /api/v1/preserveservice/preserve | POST        | preserve ticket |
 
 ***
 
 Main Invocations:
 
-| Service | URI | Method | Description |
-| --- | --- | --- | --- |
-| ts-ticketinfo-service | /api/v1/ticketinfoservice/ticketinfo | POST | query ticket info |
-| ts-seat-service | /api/v1/seatservice/seats | POST | dispatch seat for this order |
-| ts-notification-service | /api/v1/notifyservice/notification/order_cancel_success | POST |send email |
-| ts-user-service | /api/v1/userservice/users/id/ + accountId | GET | get account info |
-| ts-assurance-service | /api/v1/assuranceservice/assurances/ + assuranceType + / + orderId | GET | get assurance result |
-| ts-station-service | /api/v1/stationservice/stations/id/ + stationName | GET |query station id |
-| ts-security-service | /api/v1/securityservice/securityConfigs/ + accountId | GET | check security config |
-| ts-travel-service | /api/v1/travelservice/trip_detail | POST | get trip detail result |
-| ts-contacts-service | /api/v1/contactservice/contacts/+contactsId | GET | get contacts by Id |
-| ts-order-service | /api/v1/orderService/order | POST | create order |
-| ts-food-service | /api/v1/foodservice/orders | POST | order food |
-| ts-consign-service | /api/v1/consignservice/consigns | POST | create consign entity |
+| Service                 | URI                                                          | Method | Description                  |
+| ----------------------- | ------------------------------------------------------------ | ------ | ---------------------------- |
+| ts-ticketinfo-service   | /api/v1/ticketinfoservice/ticketinfo                         | POST   | query ticket info            |
+| ts-seat-service         | /api/v1/seatservice/seats                                    | POST   | dispatch seat for this order |
+| ts-user-service         | /api/v1/userservice/users/id/ + accountId                    | GET    | get account info             |
+| ts-assurance-service    | /api/v1/assuranceservice/assurances/ + assuranceType + / + orderId | GET    | get assurance result         |
+| ts-station-service      | /api/v1/stationservice/stations/id/ + stationName            | GET    | query station id             |
+| ts-security-service     | /api/v1/securityservice/securityConfigs/ + accountId         | GET    | check security config        |
+| ts-travel-service       | /api/v1/travelservice/trip_detail                            | POST   | get trip detail result       |
+| ts-contacts-service     | /api/v1/contactservice/contacts/+contactsId                  | GET    | get contacts by Id           |
+| ts-order-service        | /api/v1/orderService/order                                   | POST   | create order                 |
+| ts-food-service         | /api/v1/foodservice/orders                                   | POST   | order food                   |
+| ts-consign-service      | /api/v1/consignservice/consigns                              | POST   | create consign entity        |
 
 
 ### ts-price-service
@@ -714,31 +712,27 @@ Train ticket rescheduling API and differential payment API are provided in this 
 ***
 Main APIs:
 
-| URI  |  Http Method | Description | 
-| --- | --- | --- |
-| /api/v1/rebookservice/rebook | POST | endorse train ticket
-| /api/v1/rebookservice/rebook/difference | POST | pay for the price difference |
+| URI                                     | Http Method | Description                  |
+| --------------------------------------- | ----------- | ---------------------------- |
+| /api/v1/rebookservice/rebook            | POST        | endorse train ticket         |
+| /api/v1/rebookservice/rebook/difference | POST        | pay for the price difference |
 
 ***
 
 Main Invocations:
 
-| Service | URI | Method | Description |
-| --- | --- | --- | --- |
-| ts-ticketinfo-service | /api/v1/ticketinfoservice/ticketinfo | POST | query ticket info |
-| ts-seat-service | /api/v1/seatservice/seats | POST | dispatch seat for this order |
-| ts-notification-service | /api/v1/notifyservice/notification/order_cancel_success | POST |send email |
-| ts-user-service | /api/v1/userservice/users/id/ + accountId | GET | get account info |
-| ts-assurance-service | /api/v1/assuranceservice/assurances/ + assuranceType + / + orderId | GET | get assurance result |
-| ts-station-service | /api/v1/stationservice/stations/id/ + stationName | GET |query station id |
-| ts-security-service | /api/v1/securityservice/securityConfigs/ + accountId | GET | check security config |
-| ts-travel-service | /api/v1/travelservice/trip_detail | POST | get trip detail result |
-| ts-travel2-service | /api/v1/travel2service/trip_detail | POST | get trip detail result |
-| ts-contacts-service | /api/v1/contactservice/contacts/+contactsId | GET | get contacts by Id |
-| ts-order-service | /api/v1/orderService/order | POST | create order |
-| ts-order-other-service | /api/v1/orderOtherService/orderOther | POST | create order |
-| ts-food-service | /api/v1/foodservice/orders | POST | order food |
-| ts-consign-service | /api/v1/consignservice/consigns | POST | create consign entity |
+| Service                   | URI                                                  | Method | Description                                 |
+| ------------------------- | ---------------------------------------------------- | ------ | ------------------------------------------- |
+| ts-ticketinfo-service     | /api/v1/ticketinfoservice/ticketinfo                 | POST   | query ticket info                           |
+| ts-seat-service           | /api/v1/seatservice/seats                            | POST   | dispatch seat for this order                |
+| ts-train-service          | /api/v1/trainservice/trains/byName/ + trainTypeName  | GET    | get train type, as params for dispatch seat |
+| ts-route-service          | /api/v1/routeservice/routes/ + routeId               | GET    | query stations, as params for dispatch seat |
+| ts-security-service       | /api/v1/securityservice/securityConfigs/ + accountId | GET    | check security config                       |
+| ts-travel-service         | /api/v1/travelservice/trip_detail                    | POST   | get trip detail result                      |
+| ts-travel2-service        | /api/v1/travel2service/trip_detail                   | POST   | get trip detail result                      |
+| ts-order-service          | /api/v1/orderService/order                           | POST   | create order                                |
+| ts-order-other-service    | /api/v1/orderOtherService/orderOther                 | POST   | create order                                |
+| ts-inside-payment-service | /api/v1/inside_pay_service/inside_payment/difference | POST   | internal payment                            |
 
 
 
@@ -750,25 +744,26 @@ This service provide APIs to get cheapest Route, quickest Route and min Stop Sta
 ***
 Main APIs:
 
-| URI  |  Http Method | Description |
-| --- | --- | --- |
-| /api/v1/routeplanservice/routePlan/cheapestRoute | POST  | get routes in cheapest order |
-| /api/v1/routeplanservice/routePlan/quickestRoute | POST | get routes in quickest order |
-| /api/v1/routeplanservice/routePlan/minStopStations | POST | get routes in minStops Order |
-
-
+| URI                                                | Http Method | Description                  |
+| -------------------------------------------------- | ----------- | ---------------------------- |
+| /api/v1/routeplanservice/routePlan/cheapestRoute   | POST        | get routes in cheapest order |
+| /api/v1/routeplanservice/routePlan/quickestRoute   | POST        | get routes in quickest order |
+| /api/v1/routeplanservice/routePlan/minStopStations | POST        | get routes in minStops Order |
 
 ***
 
 Main Invocations:
 
-| Service | URI | Method | Description |
-| --- | --- | --- | --- |
-| ts-travel-service | /api/v1/travelservice/trip_detail | POST | get trip detail |
-| ts-station-service | /api/v1/stationservice/stations/id/+stationName | GET |get stationId by name 
-| ts-route-service | /api/v1/routeservice/routes/ + routeId | GET | get route info by routeId |
-| ts-travel-service | /api/v1/travelservice/trips/left | POST | get trip information |
-| ts-travel-service | /api/v1/travelservice/routes/ + tripId | GET | get station list |
+| Service            | URI                                             | Method | Description               |
+| ------------------ | ----------------------------------------------- | ------ | ------------------------- |
+| ts-travel-service  | /api/v1/travelservice/trip_detail               | POST   | get trip detail           |
+| ts-station-service | /api/v1/stationservice/stations/id/+stationName | GET    | get stationId by name     |
+| ts-route-service   | /api/v1/routeservice/routes/ + routeId          | GET    | get route info by routeId |
+| ts-travel-service  | /api/v1/travelservice/trips/left                | POST   | get trip information      |
+| ts-travel2-service | /api/v1/travel2service/trips/left               | POST   | get trip information      |
+| ts-travel-service  | /api/v1/travelservice/routes/ + tripId          | GET    | get station list          |
+| ts-travel-service  | /api/v1/travelservice/trips/routes              | GET    | get trips by routeId      |
+| ts-travel2-service  | /api/v1/travel2service/trips/routes              | GET    | get trips by routeId      |
 
 
 ### ts-route-service
@@ -779,13 +774,13 @@ This service provide APIs to CRUD route informations.
 ***
 Main APIs:
 
-| URI  |  Http Method | Description |
-| --- | --- | --- |
-| /api/v1/routeservice/routes | POST | create and modify route info |
-| /api/v1/routeservice/routes/{routeId} | DELETE |delete route info |
-| /api/v1/routeservice/routes/{routeId} | GET | GET route info |
-| /api/v1/routeservice/routes | GET | GET all routes' info |
-| /api/v1/routeservice/routes/{startId}/{terminalId} | GET | get route by start and terminate station |
+| URI                                                | Http Method | Description                              |
+| -------------------------------------------------- | ----------- | ---------------------------------------- |
+| /api/v1/routeservice/routes                        | POST        | create and modify route info             |
+| /api/v1/routeservice/routes/{routeId}              | DELETE      | delete route info                        |
+| /api/v1/routeservice/routes/{routeId}              | GET         | GET route info                           |
+| /api/v1/routeservice/routes                        | GET         | GET all routes' info                     |
+| /api/v1/routeservice/routes/{startId}/{terminalId} | GET         | get route by start and terminate station |
 
 ***
 
@@ -804,10 +799,10 @@ This service provide APIs to allocate seats for users and query left tickets in 
 ***
 Main APIs:
 
-| URI  |  Http Method | Description | 
-| --- | --- | --- |
-| /api/v1/seatservice/seats | POST | allocate seats for users 
-| /api/v1/seatservice/seats/left_tickets | POST | get left tickets in an interval | 
+| URI                                    | Http Method | Description                     |
+| -------------------------------------- | ----------- | ------------------------------- |
+| /api/v1/seatservice/seats              | POST        | allocate seats for users        |
+| /api/v1/seatservice/seats/left_tickets | POST        | get left tickets in an interval |
 
 
 
@@ -815,12 +810,13 @@ Main APIs:
 
 Main Invocations:
 
-| Service | URI | Method | Description |
-| --- | --- | --- | --- |
-| ts-travel-service | /api/v1/travelservice/routes/+trainNumber | GET | get all the stops for the train
-| ts-order-service | /api/v1/orderservice/order/tickets | POST | get left tickets |
-| ts-travel-service | /api/v1/travelservice/train_types/ + trainNumber | GET | get train's type | 
-| ts-config-service | /api/v1/configservice/configs/+configName | GET | get config file |
+| Service                | URI                                              | Method | Description                     |
+| ---------------------- | ------------------------------------------------ | ------ | ------------------------------- |
+| ts-travel-service      | /api/v1/travelservice/routes/+trainNumber        | GET    | get all the stops for the train |
+| ts-order-service       | /api/v1/orderservice/order/tickets               | POST   | get left tickets                |
+| ts-order-other-service | /api/v1/orderOtherService/orderOther/tickets     | POST   | get left tickets                |
+| ts-travel-service      | /api/v1/travelservice/train_types/ + trainNumber | GET    | get train's type                |
+| ts-config-service      | /api/v1/configservice/configs/+configName        | GET    | get config file                 |
 
 
 
@@ -833,22 +829,22 @@ This service provide APIs to manage security config files, includes add, delete,
 ***
 Main APIs:
 
-| URI  |  Http Method | Description |
-| --- | --- | --- |
-| /api/v1/securityservice/securityConfigs | GET | get all security config |
-| /api/v1/securityservice/securityConfigs | POST | create new security config |
-| /api/v1/securityservice/securityConfigs | PUT | modify security config |
-| /api/v1/securityservice/securityConfigs/{id} | DELETE | delete one config |
-| /api/v1/securityservice/securityConfigs/{accountId}| GET | check account id |
+| URI                                                 | Http Method | Description                |
+| --------------------------------------------------- | ----------- | -------------------------- |
+| /api/v1/securityservice/securityConfigs             | GET         | get all security config    |
+| /api/v1/securityservice/securityConfigs             | POST        | create new security config |
+| /api/v1/securityservice/securityConfigs             | PUT         | modify security config     |
+| /api/v1/securityservice/securityConfigs/{id}        | DELETE      | delete one config          |
+| /api/v1/securityservice/securityConfigs/{accountId} | GET         | check account id           |
 
 ***
 
 Main Invocations:
 
-| Service | URI | Method | Description |
-| --- | --- | --- | --- |
-| ts-order-service| /api/v1/orderservice/order/security/ + checkDate + / + accountId | GET | get security order info |
-| ts-order-other-service | /api/v1/orderOtherService/orderOther/security/ + checkDate + / + accountId | GET | get security other order info |
+| Service                | URI                                                          | Method | Description                   |
+| ---------------------- | ------------------------------------------------------------ | ------ | ----------------------------- |
+| ts-order-service       | /api/v1/orderservice/order/security/ + checkDate + / + accountId | GET    | get security order info       |
+| ts-order-other-service | /api/v1/orderOtherService/orderOther/security/ + checkDate + / + accountId | GET    | get security other order info |
 
 
 

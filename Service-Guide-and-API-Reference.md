@@ -725,8 +725,8 @@ Main Invocations:
 | ------------------------- | ---------------------------------------------------- | ------ | ------------------------------------------- |
 | ts-ticketinfo-service     | /api/v1/ticketinfoservice/ticketinfo                 | POST   | query ticket info                           |
 | ts-seat-service           | /api/v1/seatservice/seats                            | POST   | dispatch seat for this order                |
-| ts-train-service          | /api/v1/trainservice/trains/byName/ + trainTypeName  | GET    | get train type, as params for dispatch seat |
-| ts-route-service          | /api/v1/routeservice/routes/ + routeId               | GET    | query stations, as params for dispatch seat |
+| ts-train-service          | /api/v1/trainservice/trains/byName/ + trainTypeName  | GET    | get train type, as param for dispatch seat |
+| ts-route-service          | /api/v1/routeservice/routes/ + routeId               | GET    | query stations, as param for dispatch seat |
 | ts-security-service       | /api/v1/securityservice/securityConfigs/ + accountId | GET    | check security config                       |
 | ts-travel-service         | /api/v1/travelservice/trip_detail                    | POST   | get trip detail result                      |
 | ts-travel2-service        | /api/v1/travel2service/trip_detail                   | POST   | get trip detail result                      |

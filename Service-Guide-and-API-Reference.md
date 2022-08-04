@@ -865,11 +865,11 @@ Main APIs:
 | /api/v1/stationservice/stations | GET | get stations 
 | /api/v1/stationservice/stations | POST | create new station 
 | /api/v1/stationservice/stations | PUT | update station information 
-| /api/v1/stationservice/stations | DELETE | delete station 
+| /api/v1/stationservice/stations/{stationsId} | DELETE | delete station 
 | /api/v1/stationservice/stations/id/{stationNameForId} | GET | query station id by stationName 
 | /api/v1/stationservice/stations/idlist | POST | get id list by name list | 
 | /api/v1/stationservice/stations/name/{stationIdForName} | GET | get stationName by id |
-| /api/v1/stationservice/stations/namelist | GET | get id list by name list |
+| /api/v1/stationservice/stations/namelist | POST | get id list by name list |
 
 ***
 
@@ -950,6 +950,7 @@ Main APIs:
 | /api/v1/trainservice/trains/{id} | GET | get train's info by id |
 | /api/v1/trainservice/trains/{id} | DELETE | delete train's info by id |
 | /api/v1/trainservice/trains | GET | query train types |
+| /api/v1/trainservice/trains/byName/{name}| GET | get train types by name|
 
 ***
 
@@ -986,7 +987,7 @@ Main Invocations:
 | ts-travel-service | /api/v1/travelservice/trips/left | POST | get high speed trip |
 | ts-travel2-service | /api/v1/travel2service/trips/left | POST | get normal train's trip |
 | ts-ticketinfo-service | /api/v1/ticketinfoservice/ticketinfo/+stationName | GET | query station id by Name |
-| ts-station-service | /api/v1/stationservice/stations/namelist | GET | get station name list by station Id list |
+| ts-station-service | /api/v1/stationservice/stations/namelist | POST | get station name list by station Id list |
 
 
 
@@ -1002,13 +1003,13 @@ Main APIs:
 | --- | --- | --- |
 | /api/v1/travelservice/train_types/{tripId} | GET | get train type by tripId |
 | /api/v1/travelservice/routes/{tripId} | GET | get route by tripId |
-| /api/v1/travelservice/trips/routes | GET | get trip by routeId |
+| /api/v1/travelservice/trips/routes | POST | get trip by routeId |
 | /api/v1/travelservice/trips | POST | create trip |
 | /api/v1/travelservice/trips/{tripId} | GET | get trip information by tripId |
 | /api/v1/travelservice/trips | PUT | update trip |
 | /api/v1/travelservice/trips/{tripId} | DELETE | delete a trip |
 | /api/v1/travelservice/trips/left | POST | get left trip tickets |
-| /api/v1/travelservice/trip_detail | GET | get trip info with left tickets |
+| /api/v1/travelservice/trip_detail | POST | get trip info with left tickets |
 | /api/v1/travelservice/trips | GET | query all trips |
 | /api/v1/travelservice/admin_trip | GET | query all trip as an administrator |
 
@@ -1018,10 +1019,8 @@ Main Invocations:
 
 | Service | URI | Method | Description |
 | --- | --- | --- | --- |
-| ts-ticketinfo-service | /api/v1/ticketinfoservice/ticketinfo | POST | get ticket information |
-| ts-order-service | /api/v1/orderservice/order/+departureTime+/+tripId | GET | gets the number of tickets purchased |
-| ts-train-service | /api/v1/trainservice/trains/ + trainTypeId | GET | get trainType by train type Id| |
-| ts-ticketinfo-service | /api/v1/ticketinfoservice/ticketinfo/+stationName | GET | get stationId by Name |
+| ts-basic-service | /api/v1/basicservice/basic/travel | POST | query basic travel information |
+| ts-train-service | /api/v1/trainservice/trains/byName/ | GET | get trainType by train type name| |
 | ts-route-service | /api/v1/routeservice/routes/ + routeId | GET | get route information by routeId |
 | ts-seat-service | /api/v1/seatservice/seats/left_tickets | POST | get left tickets |
 
@@ -1038,13 +1037,13 @@ Main APIs:
 | --- | --- | --- |
 | /api/v1/travel2service/train_types/{tripId} | GET | get train type by tripId |
 | /api/v1/travel2service/routes/{tripId} | GET | get route by tripId |
-| /api/v1/travel2service/trips/routes | GET | get trip by routeId |
+| /api/v1/travel2service/trips/routes | POST | get trip by routeId |
 | /api/v1/travel2service/trips | POST | create trip |
 | /api/v1/travel2service/trips/{tripId} | GET | get trip information by tripId |
 | /api/v1/travel2service/trips | PUT | update trip |
 | /api/v1/travel2service/trips/{tripId} | DELETE | delete a trip |
 | /api/v1/travel2service/trips/left | POST | get left trip tickets |
-| /api/v1/travel2service/trip_detail | GET | get trip info with left tickets |
+| /api/v1/travel2service/trip_detail | POST | get trip info with left tickets |
 | /api/v1/travel2service/trips | GET | query all trips |
 | /api/v1/travel2service/admin_trip | GET | query all trip as an administrator |
 
@@ -1054,10 +1053,8 @@ Main Invocations:
 
 | Service | URI | Method | Description |
 | --- | --- | --- | --- |
-| ts-ticketinfo-service | /api/v1/ticketinfoservice/ticketinfo | POST | get ticket information |
-| ts-order-other-service | /api/v1/orderservice/order/+departureTime+/+tripId | GET | gets the number of tickets purchased |
-| ts-train-service | /api/v1/trainservice/trains/ + trainTypeId | GET | get trainType by train type Id| |
-| ts-ticketinfo-service | /api/v1/ticketinfoservice/ticketinfo/+stationName | GET | get stationId by Name |
+| ts-basic-service | /api/v1/basicservice/basic/travel | POST | query basic travel information |
+| ts-train-service | /api/v1/trainservice/trains/byName/ | GET | get trainType by train type name| |
 | ts-route-service | /api/v1/routeservice/routes/ + routeId | GET | get route information by routeId |
 | ts-seat-service | /api/v1/seatservice/seats/left_tickets | POST | get left tickets |
 
@@ -1144,3 +1141,19 @@ Main Invocations:
 | ts-order-other-service | /api/v1/orderOtherService/orderOther/ + orderId | GET | query order information by orderId |
 | ts-order-service | /api/v1/orderservice/order/+orderId | GET | query high speed order information by orderId |
 
+### ts-wait-order-service
+
+Summary: 
+This service provide APIs to manage waitlist orders.
+
+***
+Main APIs:
+| URI  |  Http Method | Description |
+| --- | --- | --- |
+| /api/v1/waitorderservice/order| POST | create a waitlist order |
+| /api/v1/waitorderservice//waitlistorders | GET | get all waitlist orders | 
+
+***
+Main Invocations:
+
+No other Invocations.

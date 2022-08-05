@@ -1229,6 +1229,30 @@ Main Invocations:
 
 No other Invocations.
 
+### ts-station-food-service
+
+Summary:
+This service provide APIs to CRUD station food.
+
+
+
+***
+Main APIs:
+
+| URI  |  Http Method | Description |
+| --- | --- | --- |
+| /api/v1/stationfoodservice/stationfoodstores | GET| get all food stores |
+| /api/v1/stationfoodservice/stationfoodstores/{stationId} | GET| get food stores by StationName|
+| /api/v1/stationfoodservice/stationfoodstores | POST| get food stores by StationNames|
+| /api/v1/stationfoodservice/stationfoodstores/bystoreid/{stationFoodStoreId} | GET| get a food store by stationFoodStoreId|
+
+***
+
+Main Invocations:
+
+No other Invocations.
+
+
 ### ts-food-delivery-service
 
 Summary:

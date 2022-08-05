@@ -40,13 +40,25 @@ Main Invocations:
 | Service | URI | Method | Description |
 | --- | --- | --- | --- |
 | ts-contacts-service | /api/v1/contactservice/contacts | GET | Get Contacts information |
-| ts-contacts-service | /api/v1/contactservice/contacts/" + contactsId | DELETE |  Delete One Contact |
+| ts-contacts-service | /api/v1/contactservice/contacts/ + contactsId | DELETE |  Delete One Contact |
 | ts-contacts-service | /api/v1/contactservice/contacts | PUT | Modify Contacts information |
 | ts-contacts-service | /api/v1/contactservice/contacts/admin | POST | add contacts |
-| ts-station-service | /api/v1/stationservice/stations | GET | get station information
-| ts-train-service | /api/v1/trainservice/trains | GET | get train information
+| ts-station-service | /api/v1/stationservice/stations | GET | get stations information |
+| ts-station-service | /api/v1/stationservice/stations | POST | add station |
+| ts-station-service | /api/v1/stationservice/stations/ + id | DELETE | Delete One Station |
+| ts-station-service | /api/v1/stationservice/stations | PUT | Modify Stations information |
+| ts-train-service | /api/v1/trainservice/trains | GET | get all trains information |
+| ts-train-service | /api/v1/trainservice/trains | POST | add train |
+| ts-train-service | /api/v1/trainservice/trains/ + id | DELETE | Delete one train |
+| ts-train-service | /api/v1/trainservice/trains | PUT | Modify Trains information |
 | ts-config-service | /api/v1/configservice/configs | GET | get config information |
-| ts-price-service | /api/v1/priceservice/prices | GET | get price information
+| ts-config-service | /api/v1/configservice/configs | POST | add config |
+| ts-config-service | /api/v1/configservice/configs / + id | DELETE | Delete one config |
+| ts-config-service | /api/v1/configservice/configs | PUT | Modify Configs information |
+| ts-price-service | /api/v1/priceservice/prices | GET | get price information |
+| ts-price-service | /api/v1/priceservice/prices | POST | add price|
+| ts-price-service | /api/v1/priceservice/prices/ + pricesId | DELETE | Delete one price|
+| ts-price-service | /api/v1/priceservice/prices | PUT | Modify Prices information |
 
 
 

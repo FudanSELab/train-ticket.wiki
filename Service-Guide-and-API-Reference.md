@@ -1208,6 +1208,27 @@ Main Invocations:
 
 No other Invocations.
 
+### ts-train-food-service
+
+Summary:
+This service provide APIs to CRUD train food.
+
+
+
+***
+Main APIs:
+
+| URI  |  Http Method | Description |
+| --- | --- | --- |
+| /api/v1/trainfoodservice/trainfoods | GET| get all train food |
+| /api/v1/trainfoodservice/trainfoods/{tripId} | GET| get train food by trip id |
+
+***
+
+Main Invocations:
+
+No other Invocations.
+
 ### ts-food-delivery-service
 
 Summary:

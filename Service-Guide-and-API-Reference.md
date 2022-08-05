@@ -463,6 +463,7 @@ Main APIs:
 | --- | --- | --- |
 | /api/v1/foodservice/orders | GET | get all foodorder |
 | /api/v1/foodservice/orders | POST | create a foodorder |
+| /api/v1/foodservice/createOrderBatch| POST | create food orders in batch |
 | /api/v1/foodservice/orders | PUT | update a food order |
 | /api/v1/foodservice/orders/{orderId} | DELETE | delete a order |
 | /api/v1/foodservice/orders/{orderId} | GET | find order by foodid |
@@ -474,10 +475,9 @@ Main Invocations:
 
 | Service | URI | Method | Description |
 | --- | --- | --- | --- |
-| ts-food-map-service | /api/v1/foodmapservice/trainfoods/ + tripId | GET | get train food list |
+| ts-train-food-service | /api/v1/trainfoodservice/trainfoods/ + tripId | GET | get train food list |
 | ts-travel-service | /api/v1/travelservice/routes/ + tripId | GET | get the station through which the train passes |
-| ts-station-service | /api/v1/stationservice/stations/id/ + startStation | GET | get station id |
-| ts-food-map-service | /api/v1/foodmapservice/foodstores  | POST | get all food by station list |
+| ts-station-food-service | /api/v1/stationfoodservice/stationfoodstores | POST | get station food stores by stationNames |
 
 
 
@@ -1221,7 +1221,7 @@ Main APIs:
 | URI  |  Http Method | Description |
 | --- | --- | --- |
 | /api/v1/trainfoodservice/trainfoods | GET| get all train food |
-| /api/v1/trainfoodservice/trainfoods/{tripId} | GET| get train food by trip id |
+| /api/v1/trainfoodservice/trainfoods/{tripId} | GET| get train food list by trip id |
 
 ***
 
@@ -1241,10 +1241,10 @@ Main APIs:
 
 | URI  |  Http Method | Description |
 | --- | --- | --- |
-| /api/v1/stationfoodservice/stationfoodstores | GET| get all food stores |
-| /api/v1/stationfoodservice/stationfoodstores/{stationId} | GET| get food stores by StationName|
-| /api/v1/stationfoodservice/stationfoodstores | POST| get food stores by StationNames|
-| /api/v1/stationfoodservice/stationfoodstores/bystoreid/{stationFoodStoreId} | GET| get a food store by stationFoodStoreId|
+| /api/v1/stationfoodservice/stationfoodstores | GET| get all station food stores |
+| /api/v1/stationfoodservice/stationfoodstores/{stationId} | GET| get station food stores by StationName|
+| /api/v1/stationfoodservice/stationfoodstores | POST| get station food stores by StationNames|
+| /api/v1/stationfoodservice/stationfoodstores/bystoreid/{stationFoodStoreId} | GET| get a station food store by stationFoodStoreId|
 
 ***
 

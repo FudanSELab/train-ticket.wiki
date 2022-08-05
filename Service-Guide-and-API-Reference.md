@@ -106,7 +106,7 @@ Main APIs:
 
 | URI  |  Http Method | Description |
 | --- | --- | --- |
-| /api/v1/adminrouteservice/adminroute | GET |get all routes information |
+| /api/v1/adminrouteservice/adminroute | GET |get all routes' information |
 | /api/v1/adminrouteservice/adminroute | POST | add one route |
 | /api/v1/adminrouteservice/adminroute/{routeId} | DELETE | delete one route |
 
@@ -118,9 +118,10 @@ Main Invocations:
 
 | Service | URI | Method | Description |
 | --- | --- | --- | --- |
-| ts-route-service | /api/v1/routeservice/routes | GET | | get route information
-| ts-route-service | /api/v1/routeservice/routes | POST | add one route 
-| ts-route-service | /api/v1/routeservice/routes/+routeId | DELETE | delete one route 
+| ts-route-service | /api/v1/routeservice/routes | GET | get all routes' information |
+| ts-route-service | /api/v1/routeservice/routes | POST | create or modify route |
+| ts-route-service | /api/v1/routeservice/routes/+routeId | DELETE | delete one route |
+| ts-station-service | /api/v1/stationservice/stations/idlist | POST | check if stations exist |
 
 
 ### ts-admin-travel-service
@@ -152,6 +153,9 @@ Main Invocations:
 | ts-travel2-service | /api/v1/travel2service/trips | PUT | modify other trip information |
 | ts-travel-service | /api/v1/travelservice/trips + tripId | DELETE | delete G or D trip entity |
 | ts-travel2-service | /api/v1/travel2service/trips + tripId | DELETE | delete other trip entity |
+| ts-station-service | /api/v1/stationservice/stations/idlist | POST | check if stations exist |
+| ts-train-service | /api/v1/trainservice/trains/byName/ + trainTypeName | GET | get train type by train type name |
+| ts-route-service | /api/v1/routeservice/routes/ + routeId | GET | get route by id |
 
 
 ### ts-admin-user-service

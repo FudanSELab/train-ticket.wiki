@@ -1207,3 +1207,33 @@ Main APIs:
 Main Invocations:
 
 No other Invocations.
+
+### ts-food-delivery-service
+
+Summary:
+This service provide APIs to CRUD food delivery orders.
+
+
+
+***
+Main APIs:
+
+| URI  |  Http Method | Description |
+| --- | --- | --- |
+| /api/v1/fooddeliveryservice/orders | POST| create a food delivery order |
+| /api/v1/fooddeliveryservice/orders/d/{orderId} | DELETE| delete a food delivery order |
+| /api/v1/fooddeliveryservice/orders/{orderId} | GET| get a food delivery order |
+| /api/v1/fooddeliveryservice/orders/all | GET| get all food delivery orders |
+| /api/v1/fooddeliveryservice/orders/store/{storeId} | GET | get food delivery orders by storeId|
+| /api/v1/fooddeliveryservice/orders/tripid | PUT| update food delivery orders' trip id |
+| /api/v1/fooddeliveryservice/orders/seatno | PUT| update food delivery orders' seat number|
+| /api/v1/fooddeliveryservice/orders/dtime | PUT| update food delivery orders' delivery time|
+
+***
+
+Main Invocations:
+
+| Service | URI | Method | Description |
+| --- | --- | --- | --- |
+| ts-station-food-service | /api/v1/stationfoodservice/stationfoodstores/bystoreid/ + stationFoodStoreId| GET | get station food store info by id|
+

@@ -16,10 +16,21 @@ Main APIs:
 |/adminbasic/contacts | PUT | Modify contacts information |
 |/adminbasic/contacts | POST | Add contacts |
 |/adminbasic/stations | GET | Get all stations information |
+|/adminbasic/stations/{id} | DELETE | Delete stations by Id |
+|/adminbasic/stations| PUT | Modify stations information |
+|/adminbasic/stations| POST | Add stations |
 |/adminbasic/trains | GET | Get all trains information |
-|/adminbasic/configs| GET | Get all configs information |
+|/adminbasic/trains/{id} | DELETE | Delete trains by Id |
+|/adminbasic/trains | PUT | Modify trains information |
+|/adminbasic/trains | POST | Add trains |
+|/adminbasic/configs | GET | Get all configs information |
+|/adminbasic/configs/{name} | DELETE | Delete configs by Name |
+|/adminbasic/configs | PUT | Modify configs information |
+|/adminbasic/configs | POST | Add configs |
 |/adminbasic/prices | GET | Get prices information |
-
+|/adminbasic/prices/{pricesId} | DELETE | Delete prices by Id |
+|/adminbasic/prices | PUT | Modify prices information |
+|/adminbasic/prices | POST | Add stations |
 
 
 ***

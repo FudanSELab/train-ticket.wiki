@@ -557,7 +557,7 @@ Main APIs:
 | URI  |  Http Method | Description |
 | --- | --- | --- |
 | /api/v1/orderOtherService/orderOther/tickets | **POST** | get ticket list by date and trip id |
-| /api/v1/orderOtherService/orderOther/ | POST | create order |
+| /api/v1/orderOtherService/orderOther | POST | create order |
 | /api/v1/orderOtherService/orderOther/admin | POST |admin create new order |
 | /api/v1/orderOtherService/orderOther/query | **POST** | query orders |
 | /api/v1/orderOtherService/orderOther/refresh | **POST** | query order for refresh |

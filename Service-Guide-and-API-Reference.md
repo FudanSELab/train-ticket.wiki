@@ -1181,32 +1181,6 @@ Main Invocations:
 
 No other Invocations.
 
-### ts-inside-payment-service
-
-Summary:
-This service provide APIs to manage high speed train's trip.
-
-***
-Main APIs:
-
-| URI                                        | Http Method | Description                        |
-| ------------------------------------------ | ----------- | ---------------------------------- |
-| /api/v1/inside_pay_service/inside_payment | POST | pay for an order |
-| /api/v1/inside_pay_service/inside_payment/account | POST | create account by payment info |
-| /api/v1/inside_pay_service/inside_payment/{userId}/{money} | GET | add money with user id, money |
-| /api/v1/inside_pay_service/inside_payment/payment | GET | query payment info |
-| /api/v1/inside_pay_service/inside_payment/account | GET | query account info |
-| /api/v1/inside_pay_service/inside_payment/drawback/{userId}/{money} | GET | drawback with user id, money |
-| /api/v1/inside_pay_service/inside_payment/difference | POST | pay difference by payment info |
-| /api/v1/inside_pay_service/inside_payment/money | GET | query add money |
-
-
-
-***
-
-Main Invocations:
-
-No other Invocations.
 
 ### ts-train-food-service
 

@@ -595,21 +595,21 @@ Main APIs:
 
 | URI  |  Http Method | Description |
 | --- | --- | --- |
-| /api/v1/orderOtherService/order/tickets | **POST** | get ticket list by date and trip id |
-| /api/v1/orderOtherService/order/ | POST | create order |
-| /api/v1/orderOtherService/order/admin | POST |admin create new order |
-| /api/v1/orderOtherService/order/query | **POST** | query orders |
-| /api/v1/orderOtherService/order/refresh | **POST** | query order for refresh |
-| /api/v1/orderOtherService/order/{travelDate}/{trainNumber} | GET | query sold tickets |
-| /api/v1/orderOtherService/order/price/{orderId} | GET | get order price by orderId |
-| /api/v1/orderOtherService/order/orderPay/{orderId} | GET | pay a order |
-| /api/v1/orderOtherService/order/{orderId} | GET | get order by id |
-| /api/v1/orderOtherService/order/status/{orderId}/{status} | **GET** | Modify order |
-| /api/v1/orderOtherService/order/security/{checkDate}/{accountId} | GET | check order's security |
-| /api/v1/orderOtherService/order | PUT | modify orders |
-| /api/v1/orderOtherService/order/admin |  PUT | update order |
-| /api/v1/orderOtherService/order/{orderId} | DELETE | delete order |
-| /api/v1/orderOtherService/order | GET | find all order |
+| /api/v1/orderservice/order/tickets | **POST** | get ticket list by date and trip id |
+| /api/v1/orderservice/order/ | POST | create order |
+| /api/v1/orderservice/order/admin | POST |admin create new order |
+| /api/v1/orderservice/order/query | **POST** | query orders |
+| /api/v1/orderservice/order/refresh | **POST** | query order for refresh |
+| /api/v1/orderservice/order/{travelDate}/{trainNumber} | GET | query sold tickets |
+| /api/v1/orderservice/order/price/{orderId} | GET | get order price by orderId |
+| /api/v1/orderservice/order/orderPay/{orderId} | GET | pay a order |
+| /api/v1/orderservice/order/{orderId} | GET | get order by id |
+| /api/v1/orderservice/order/status/{orderId}/{status} | **GET** | Modify order |
+| /api/v1/orderservice/order/security/{checkDate}/{accountId} | GET | check order's security |
+| /api/v1/orderservice/order | PUT | modify orders |
+| /api/v1/orderservice/order/admin |  PUT | update order |
+| /api/v1/orderservice/order/{orderId} | DELETE | delete order |
+| /api/v1/orderservice/order | GET | find all order |
 
 ***
 

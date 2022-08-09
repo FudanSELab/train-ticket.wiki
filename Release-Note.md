@@ -1,10 +1,10 @@
 ## [1.0.0 - Upgrade](https://github.com/FudanSELab/train-ticket/blob/release-1.0.0/CHANGELOG-1.0.md) (2022-08-09)
 #### New Features
-*Service Discovery: Nacos
-*Gateway
-*Flow Control: Sentinel
-*Monitoring: Promethues+Grafana Deployment
-*Distributed Tracing: Skywalking+ES Support
+* Service Discovery: Nacos
+* Gateway
+* Flow Control: Sentinel
+* Monitoring: Promethues+Grafana Deployment
+* Distributed Tracing: Skywalking+ES Support
 ## [0.0.4 - Upgrade](https://github.com/FudanSELab/train-ticket) (2020-05-19)
 #### New Features
 * Add unit test.

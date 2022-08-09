@@ -190,8 +190,6 @@ Main Invocations:
 Summary: 
 This service provide APIs to manage and buy assurance, include many get APIs to get assurance information by different parameter, delete APIs to cancel assurance order and PATCH API to modify assurance order.
 
-**(There's some RESTful problems in this service for now.)**
-
 ***
 Main APIs:
 
